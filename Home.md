@@ -7,3 +7,7 @@
 | Jhon Edinson Muñoz Riaños  | je.munozr1@uniandes.edu.co  |
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co |
 | Cristian Zapata Torres | c.zapatat@uniandes.edu.co |
+
+### [Historías de Arquitectura Iniciales](https://github.com/icgodmemAndes/MISW-4202-Proyecto-MISW4202-202401-Grupo012/wiki/Listado-de-historias-de-usuario)
+
+### [Historias de Arquitectura - Disponibilidad]()
