@@ -1,4 +1,4 @@
-## Proyecto Arquitecturas agiles
+## Proyecto Arquitecturas Agiles
 ### Integrantes
 
 | Nombre                     | Correo                      |
