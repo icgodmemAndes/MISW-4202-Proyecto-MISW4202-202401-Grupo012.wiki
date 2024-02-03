@@ -8,7 +8,7 @@
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co |
 | Cristian Zapata Torres | c.zapatat@uniandes.edu.co |
 
-## [BackLog](https://github.com/users/icgodmemAndes/projects/1/views/3)
+### [BackLog](https://github.com/users/icgodmemAndes/projects/1/views/3)
 
 ### [Historias de Arquitectura Iniciales](https://github.com/icgodmemAndes/MISW-4202-Proyecto-MISW4202-202401-Grupo012/wiki/Listado-de-historias-de-arquitectura)
 
