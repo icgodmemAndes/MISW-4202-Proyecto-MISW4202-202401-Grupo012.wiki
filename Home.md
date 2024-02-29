@@ -13,3 +13,5 @@
 ### [Historias de Arquitectura Iniciales](https://github.com/icgodmemAndes/MISW-4202-Proyecto-MISW4202-202401-Grupo012/wiki/Listado-de-historias-de-arquitectura)
 
 ### [Historias de Arquitectura - Disponibilidad](https://github.com/icgodmemAndes/MISW-4202-Proyecto-MISW4202-202401-Grupo012/wiki/Listado-de-historias-de-arquitectura-%E2%80%90-Disponibilidad)
+
+### [Historias de Arquitectura - Seguridad](Listado-de-historias-de-Arquitectura-‐-Seguridad)
